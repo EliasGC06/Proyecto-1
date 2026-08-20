@@ -1,21 +1,20 @@
 # PROYECTO 1
-**Autor: Elias Garcia Cisneros **
-**Fecha de la última versión: 20/08/2026**
-**Repositorio: 1**
+**Autor:** Elias Garcia Cisneros
+**Fecha de la última versión:**20/08/2026
+**Repositorio:** 1
 
 ---
 
 ## 1. Descripción del sistema
 
-**Nombre del sistema: **
+**Nombre del sistema:** Base de datos e vacantes 
 
-**Descripción:**
+**Descripción:** Es una base de datos sobre las vacantes disponibles, prospectos y el personal que tenemos activo en la empresa. cada prospecto tiene su informacion, nombre, edad, puesto, empresa, horario, localidad donde vive, documentos, urgencia por cubrir la vacnate, comentarios
 
 ---
 
 ## 2. Problema y usuarios
 
-*Instrucción: qué problema resuelve, a quién le sirve y, muy importante, qué hace esa gente hoy para arreglárselas sin el sistema. Esa última parte es la que revela el problema real.*
 
 **El problema:**
 
